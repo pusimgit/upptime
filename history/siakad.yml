@@ -1,7 +1,7 @@
 url: https://siakad.unmer.ac.id/
-status: degraded
-code: 502
-responseTime: 30818
-lastUpdated: 2026-12-19T07:42:38.836Z
+status: up
+code: 200
+responseTime: 3113
+lastUpdated: 2026-12-19T13:34:26.107Z
 startTime: 2021-11-15T22:53:49.000Z
 generator: Upptime <https://github.com/upptime/upptime>
