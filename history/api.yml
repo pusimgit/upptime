@@ -1,7 +1,7 @@
 url: https://api.unmer.ac.id/
-status: down
-code: 521
-responseTime: 249
-lastUpdated: 2026-12-25T02:53:39.034Z
+status: degraded
+code: 522
+responseTime: 19585
+lastUpdated: 2026-12-26T02:46:36.387Z
 startTime: 2021-11-15T08:41:32.000Z
 generator: Upptime <https://github.com/upptime/upptime>
